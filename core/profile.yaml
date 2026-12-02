@@ -1,11 +1,11 @@
 # Candidate Master Ground Truth Profile (Resume-as-Code)
-# Immutable contact and location rules: location is strictly "Jaunpur, UP, India" and never altered.
+# Immutable contact and location rules: location is strictly "Varanasi, UP, India" and never altered.
 schema_version: "1.0.0"
 # Ordering convention: experience highlights and leadership are listed by signal strength (quantified production impact, applied GenAI/automation, measurement), highest first. Generators take the leading N; nothing is deleted.
 
 candidate:
   name: "Aman Verma"
-  location: "Jaunpur, UP, India" # Immutable home location
+  location: "Varanasi, UP, India" # Immutable home location
   email: "akverma4aman@gmail.com"
   phone: "+91 6386617608"
   linkedin: "linkedin.com/in/amanverma765"
@@ -63,12 +63,13 @@ experience:
       - "Developed a high-throughput trademark search and monitoring engine in Kotlin, Spring Boot, and PostgreSQL, leveraging Coroutines with 25 parallel worker threads and semaphore rate limits to sweep 5,000-record chunks across public registries."
       - "Engineered resilient data ingestion pipelines in Ktor and Jsoup with automated CAPTCHA resolution and 50-step exponential backoff retries (2m-15m bounds), persisting trademark oppositions via Flyway migrations and PostgreSQL trigram search."
       - "Implemented Square POS OAuth 2.0 merchant onboarding and webhook ingestion pipelines in Spring Boot and Spring Data JPA, automating merchant onboarding in under 2 minutes with idempotent payment transaction verification and replay protection."
-      - "Constructed reactive REST endpoints using Spring Boot, Spring Security JWT authentication, and Docker Compose, decoupling automated scraping worker bots from the customer-facing dashboard."
+      - "Constructed reactive REST endpoints in Java using Spring Boot, Spring Security JWT authentication, and Docker Compose, decoupling automated scraping worker bots from the customer-facing dashboard."
       - "Engineered dynamic Apple Wallet pass generation and distribution using PassKit (jpasskit) and X.509 cryptographic signing, streaming signed .pkpass bundles with configurable expiration TTL."
       - "Engineered real-time POS screen activation using Firebase Cloud Messaging (FCM) to trigger the customer-facing spin wheel instantly upon verified Square checkout webhooks."
       - "Shipped Coupit, a cross-platform customer loyalty app in Compose Multiplatform (CMP) and Spring Boot, engineering a 60 FPS physics-driven Canvas spin wheel with continuous angular velocity deceleration and MVI state flows."
       - "Structured Clean Architecture across Android and iOS with shared Kotlin Multiplatform (KMP) domain models, Koin DI, and multi-engine Ktor HTTP client abstractions with dynamic on-device QR voucher generation."
     verified_skills:
+      - "Java"
       - "Kotlin"
       - "Compose Multiplatform (CMP)"
       - "Kotlin Multiplatform (KMP)"
@@ -98,6 +99,7 @@ leadership:
 skills:
   languages_and_core:
     - "Kotlin"
+    - "Java"
     - "Python"
     - "SQL"
     - "Bash"

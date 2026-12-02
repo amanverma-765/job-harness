@@ -16,7 +16,7 @@
           "type": "string",
           "description": "Header subtitle, bare canonical functional title only. Empty string renders name and contact alone (CLAUDE.md 2.2)."
         },
-        "location": { "type": "string", "description": "Immutable: Jaunpur, UP, India." },
+        "location": { "type": "string", "description": "Immutable: Varanasi, UP, India." },
         "phone": { "type": "string" },
         "email": { "type": "string" },
         "linkedin": { "type": "string" },
