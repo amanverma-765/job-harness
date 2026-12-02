@@ -141,8 +141,8 @@
     #grid(
       columns: (3.2fr, 1fr),
       align(left)[
-        *#role* \
-        _#name _
+        *#name* \
+        _#role _
       ],
       align(right)[
         #date \
@@ -167,7 +167,6 @@
   set block(above: 0.45em, below: 0em)
   pad(left: 0.8em, right: 0.4em, box[
     *#name*
-    #if skills != "" [ | _#skills _]
     #if link_url != "" [
       #h(1fr)
       #let label = {

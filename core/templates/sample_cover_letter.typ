@@ -2,7 +2,7 @@
 
 #show: cover_letter.with(
   name: "Aman Verma",
-  location: "Jaunpur, UP, India",
+  location: "Varanasi, UP, India",
   phone: "+91 6386617608",
   email: "akverma4aman@gmail.com",
   linkedin: "linkedin.com/in/amanverma765",
